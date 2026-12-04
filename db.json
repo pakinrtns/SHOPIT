@@ -1,0 +1,361 @@
+{
+  "users": [
+    {
+      "id": "3566",
+      "username": "Crep Kollawat",
+      "email": "crep123@gmail.com",
+      "password": "12345678",
+      "profileImage": "https://scontent.fbkk25-1.fna.fbcdn.net/v/t1.15752-9/553505651_1294397318604133_498457784573034893_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeEF5NMPIDuIHQXT8FFJgMwWNSkEB8NNaYQ1KQQHw01phDntu5_d4nuAcPedqXLKt9iAoFisRn_BP_aZc635btoZ&_nc_ohc=tymAfUwlkEcQ7kNvwF6tBUc&_nc_oc=Admxca1W3F3vOgXQffWPqWc8j4F0Z9uuBLOiP5f6cwtZtRPBs0qzumZkpxqHTi9flyDl8tXw-a6Q4qnqDaVGTJDD&_nc_zt=23&_nc_ht=scontent.fbkk25-1.fna&oh=03_Q7cD3QEXBLMh6AqrEA2Nvjjg2ZcYhnY2GAm3pSlyGi-wedasJw&oe=690311EC"
+    },
+    {
+      "id": "7d54",
+      "username": "palm",
+      "email": "palm123@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "cda0",
+      "username": "Keke",
+      "email": "keke123@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "2a18",
+      "username": "CJ",
+      "email": "jandeang123@gmail.com",
+      "password": "12345",
+      "profileImage": "https://i.pravatar.cc/150?u=jandeang123@gmail.com"
+    },
+    {
+      "id": "1a8b",
+      "username": "Somchai Jaidee",
+      "email": "somchai123@gmail.com",
+      "password": "12345",
+      "profileImage": "https://preview.redd.it/why-roblox-man-face-look-like-eli-vance-v0-z3m1p17h7rxc1.png?width=420&format=png&auto=webp&s=571080804dec87186545e0176a305619b453e632"
+    },
+    {
+      "id": "3e58",
+      "username": "BankEiEi",
+      "email": "bankeiei49@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "99d4",
+      "username": "test1",
+      "email": "test",
+      "password": "1234"
+    }
+  ],
+  "shops": [
+    {
+      "id": "s1",
+      "userId": "3566",
+      "shopName": "Crep Store",
+      "shopImage": "https://scontent.fbkk25-1.fna.fbcdn.net/v/t1.15752-9/553505651_1294397318604133_498457784573034893_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeEF5NMPIDuIHQXT8FFJgMwWNSkEB8NNaYQ1KQQHw01phDntu5_d4nuAcPedqXLKt9iAoFisRn_BP_aZc635btoZ&_nc_ohc=tymAfUwlkEcQ7kNvwF6tBUc&_nc_oc=Admxca1W3F3vOgXQffWPqWc8j4F0Z9uuBLOiP5f6cwtZtRPBs0qzumZkpxqHTi9flyDl8tXw-a6Q4qnqDaVGTJDD&_nc_zt=23&_nc_ht=scontent.fbkk25-1.fna&oh=03_Q7cD3QEXBLMh6AqrEA2Nvjjg2ZcYhnY2GAm3pSlyGi-wedasJw&oe=690311EC"
+    },
+    {
+      "id": "af3b",
+      "userId": "3566",
+      "shopName": "CrepShop",
+      "shopImage": "https://placehold.co/400x400/8A2BE2/FFFFFF?text=Shop"
+    },
+    {
+      "id": "51ff",
+      "userId": "7d54",
+      "shopName": "Palm Shop",
+      "shopImage": "https://i.ytimg.com/vi/8SsaJmC6hjw/maxresdefault.jpg"
+    },
+    {
+      "id": "c9bd",
+      "userId": "cda0",
+      "shopName": "Keke shop",
+      "shopImage": "https://placehold.co/400x400/8A2BE2/FFFFFF?text=Shop"
+    },
+    {
+      "id": "645a",
+      "userId": "2a18",
+      "shopName": "rif",
+      "shopImage": "https://placehold.co/400x400/8A2BE2/FFFFFF?text=Shop"
+    },
+    {
+      "id": "f6b2",
+      "userId": "1a8b",
+      "shopName": "Loma Shop",
+      "shopImage": "https://images.pexels.com/photos/64219/dolphin-marine-mammals-water-sea-64219.jpeg"
+    },
+    {
+      "id": "0ca0",
+      "userId": "99d4",
+      "shopName": "fgdfgd",
+      "shopImage": "https://placehold.co/400x400/8A2BE2/FFFFFF?text=Shop"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "shopId": "s1",
+      "name": "เสื้อยืดคอตตอน",
+      "price": 299,
+      "category": "แฟชั่น & ความงาม",
+      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/425974/item/goods_07_425974_3x4.jpg?width=494",
+      "description": "เสื้อยืดทำจากผ้าคอตตอน 100% นุ่มสบาย ใส่ได้ทุกโอกาส"
+    },
+    {
+      "shopId": "s1",
+      "name": "หูฟังไร้สาย Pro",
+      "price": 1200,
+      "category": "อิเล็กทรอนิกส์ & อุปกรณ์เสริม",
+      "image": "https://image.makewebeasy.net/makeweb/m_1200x600/cY6WnQw90/DefaultData/product_ep01_black.webp?v=202405291424",
+      "description": "หูฟังไร้สายคุณภาพเสียงระดับโปร เบสหนัก ฟังสนุก",
+      "id": "2"
+    },
+    {
+      "shopId": "51ff",
+      "name": "ไม้ถูพื้น",
+      "price": 250,
+      "category": "ของใช้ในบ้าน & ไลฟ์สไตล์",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlNKFeslYsXf4eWSMtS6A0k7kDmo95L6Ppr_f70SMbDQ&s=10",
+      "description": "ไม้ถูพื้นคุณภาพดี ราคาถูก",
+      "id": "33ce"
+    },
+    {
+      "id": "7867",
+      "shopId": "51ff",
+      "name": "Notebook",
+      "price": 25000,
+      "category": "อิเล็กทรอนิกส์ & อุปกรณ์เสริม",
+      "image": "https://addin.co.th/wp-content/uploads/2023/07/notebook-lenovo-v15-gen4-business-black-03.jpg",
+      "description": "Notebook gaming for everyone"
+    },
+    {
+      "id": "c3a0",
+      "shopId": "51ff",
+      "name": "Keyboard",
+      "price": 3000,
+      "category": "อิเล็กทรอนิกส์ & อุปกรณ์เสริม",
+      "image": "https://row.hyperx.com/cdn/shop/files/hyperx_alloy_origins_60_us_5_top_down_special_renamed_11.jpg?v=1737968262&width=1946",
+      "description": "wowwwwww"
+    },
+    {
+      "id": "3d9c",
+      "shopId": "f6b2",
+      "name": "ขนมผิง",
+      "price": 150,
+      "category": "อาหาร & เครื่องดื่ม",
+      "image": "https://www.foodequipment.co.th/wp-content/uploads/2025/01/6.jpg",
+      "description": "อร่อย"
+    }
+  ],
+  "orders": [
+    {
+      "id": "b2d3",
+      "userId": "3566",
+      "productId": "1",
+      "addressId": "3cfb",
+      "status": "Cancelled",
+      "orderDate": "2025-09-30T08:11:03.773Z"
+    },
+    {
+      "id": "573b",
+      "userId": "3566",
+      "productId": "2",
+      "addressId": "3cfb",
+      "status": "Cancelled",
+      "orderDate": "2025-09-30T08:16:07.843Z"
+    },
+    {
+      "id": "36e3",
+      "userId": "3566",
+      "productId": "2",
+      "addressId": "3cfb",
+      "status": "Cancelled",
+      "orderDate": "2025-09-30T08:24:04.893Z"
+    },
+    {
+      "id": "d464",
+      "userId": "7d54",
+      "productId": "33ce",
+      "addressId": "76bf",
+      "status": "Cancelled",
+      "orderDate": "2025-09-30T08:30:50.762Z"
+    },
+    {
+      "id": "d06a",
+      "userId": "7d54",
+      "productId": "33ce",
+      "addressId": "76bf",
+      "status": "Completed",
+      "orderDate": "2025-09-30T08:40:13.879Z"
+    },
+    {
+      "id": "1447",
+      "userId": "3566",
+      "productId": "1",
+      "addressId": "e92e",
+      "status": "Completed",
+      "orderDate": "2025-09-30T08:45:07.862Z"
+    },
+    {
+      "id": "3b10",
+      "userId": "3566",
+      "productId": null,
+      "addressId": "3cfb",
+      "status": "Cancelled",
+      "orderDate": "2025-09-30T08:48:59.113Z"
+    },
+    {
+      "id": "d922",
+      "userId": "cda0",
+      "productId": "2",
+      "addressId": "ec20",
+      "status": "Completed",
+      "orderDate": "2025-09-30T08:58:42.495Z"
+    },
+    {
+      "id": "a3fc",
+      "userId": "7d54",
+      "productId": "7867",
+      "addressId": "76bf",
+      "status": "Completed",
+      "orderDate": "2025-09-30T09:37:41.829Z"
+    },
+    {
+      "id": "998c",
+      "userId": "7d54",
+      "productId": "2",
+      "addressId": "2bd4",
+      "status": "Cancelled",
+      "orderDate": "2025-09-30T09:52:37.898Z"
+    },
+    {
+      "id": "789d",
+      "userId": "7d54",
+      "productId": "c3a0",
+      "addressId": "76bf",
+      "status": "Completed",
+      "orderDate": "2025-09-30T09:53:04.311Z"
+    },
+    {
+      "id": "94cc",
+      "userId": "1a8b",
+      "productId": "3d9c",
+      "addressId": "f971",
+      "status": "Cancelled",
+      "orderDate": "2025-09-30T10:15:40.702Z"
+    },
+    {
+      "id": "67c8",
+      "userId": "1a8b",
+      "productId": "3d9c",
+      "addressId": "f971",
+      "status": "Completed",
+      "orderDate": "2025-09-30T10:16:16.065Z"
+    },
+    {
+      "id": "f4d5",
+      "userId": "99d4",
+      "productId": "1",
+      "addressId": null,
+      "productSnapshot": {
+        "id": "1",
+        "shopId": "s1",
+        "name": "เสื้อยืดคอตตอน",
+        "price": 299,
+        "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/425974/item/goods_07_425974_3x4.jpg?width=494",
+        "shopName": "Crep Store"
+      },
+      "status": "Cancelled",
+      "orderDate": "2026-11-28T17:00:01.364Z"
+    },
+    {
+      "id": "df31",
+      "userId": "99d4",
+      "productId": "3d9c",
+      "addressId": "8736",
+      "productSnapshot": {
+        "id": "3d9c",
+        "shopId": "f6b2",
+        "name": "ขนมผิง",
+        "price": 150,
+        "image": "https://www.foodequipment.co.th/wp-content/uploads/2025/01/6.jpg",
+        "shopName": "Loma Shop"
+      },
+      "status": "Cancelled",
+      "orderDate": "2026-11-28T20:51:29.267Z"
+    }
+  ],
+  "addresses": [
+    {
+      "id": "3cfb",
+      "userId": "3566",
+      "fullName": "Kollawat Crep",
+      "phone": "12345",
+      "addressLine1": "NakhonSri 80160",
+      "addressLine2": "222"
+    },
+    {
+      "id": "76bf",
+      "userId": "7d54",
+      "fullName": "Palm",
+      "phone": "1111",
+      "addressLine1": "80160",
+      "addressLine2": "222"
+    },
+    {
+      "id": "e92e",
+      "userId": "3566",
+      "fullName": "mark",
+      "phone": "123",
+      "addressLine1": "Thailand 80160",
+      "addressLine2": "222"
+    },
+    {
+      "id": "ec20",
+      "userId": "cda0",
+      "fullName": "keke",
+      "phone": "123",
+      "addressLine1": "asdsada",
+      "addressLine2": "sgfsgfs"
+    },
+    {
+      "id": "1df4",
+      "userId": "2a18",
+      "fullName": "chanankorn jandeang",
+      "phone": "0881112233",
+      "addressLine1": "Nakhon sri thammarat 80160",
+      "addressLine2": "222 M1"
+    },
+    {
+      "id": "2bd4",
+      "userId": "7d54",
+      "fullName": "dsfdsf",
+      "phone": "34343",
+      "addressLine1": "fdgdfh",
+      "addressLine2": "ghgfhgf"
+    },
+    {
+      "id": "f971",
+      "userId": "1a8b",
+      "fullName": "Somchai Jaidee",
+      "phone": "08881234567",
+      "addressLine1": "นครศรีธรรมราช 80160",
+      "addressLine2": "222 หอพักลักษณานิเวศ0"
+    },
+    {
+      "id": "fc30",
+      "userId": "1a8b",
+      "fullName": "siudidi",
+      "phone": "16468686",
+      "addressLine1": "aiskjs",
+      "addressLine2": "iwieis"
+    },
+    {
+      "id": "8736",
+      "userId": "99d4",
+      "fullName": "e",
+      "phone": "35",
+      "addressLine1": "fffg",
+      "addressLine2": "njf"
+    }
+  ]
+}
